@@ -6,7 +6,7 @@ let graficoPizza = null;
 const tiposConclusao = [
   {
     tipo: "ENTREGA",
-    palavras: ["ENTREGA", "DELIVY", "IFOOD", "CORREIOS", "ALMOÇO", "MARMITA", "VAI DESCER"]
+    palavras: ["ENTREGA", "DELIVY", "IFOOD", "CORREIOS", "ALMOÇO", "MARMITA", "VAI DESCER", "COMPRA"]
   },
   {
     tipo: "PRESTADOR",
